@@ -1,5 +1,5 @@
 ## KafkaProducer
-A hands-on project exploring Apache Kafka and event-driven communication through a Kafka Producer implementation.
+A hands-on project exploring Apache Kafka and event-driven communication through a Kafka Consumer implementation.
 
 ### What I Learned
 This project is intended to strengthen my understanding of:
